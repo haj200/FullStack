@@ -27,8 +27,8 @@ export default class Voiture extends Component {
     // URL dynamique selon Docker ou localhost
     const API_URL =
       window.location.hostname === "localhost"
-        ? "http://localhost:8080/proprietaires"
-        : "http://backend:8080/proprietaires";
+        ? "/api/proprietaires"
+        : "http://backend:8080/api/proprietaires";
 
     axios
       .get(API_URL)
@@ -63,8 +63,8 @@ export default class Voiture extends Component {
 
     const API_URL =
       window.location.hostname === "localhost"
-        ? "http://localhost:8080/voitures"
-        : "http://backend:8080/voitures";
+        ? "http://localhost:8080/api/voitures"
+        : "http://backend:8080/api/voitures";
 
     try {
       const response = await axios.post(API_URL, voiture);
