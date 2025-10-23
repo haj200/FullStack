@@ -1,0 +1,1 @@
+{"timestamp":"2025-10-23T16:26:57.516+00:00","status":400,"error":"Bad Request","message":"Unknown dependency 'springdoc-openapi-starter-webmvc-ui' check project metadata","path":"/starter.zip"}

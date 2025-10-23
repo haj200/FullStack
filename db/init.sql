@@ -1,0 +1,5 @@
+-- Script SQL initial optionnel pour MariaDB
+-- Les données initiales seront insérées par le CommandLineRunner de Spring Boot.
+-- CREATE DATABASE IF NOT EXISTS springboot;
+-- USE springboot;
+-- INSERT INTO proprietaire (prenom, nom) VALUES ('Test', 'User');
